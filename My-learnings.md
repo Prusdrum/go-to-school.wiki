@@ -1,0 +1,5 @@
+I will write down my learnings as I go
+
+## 2023-11-09
+How to define folder structure? I plan to have a universal domain logic that can be easily swapped with Rest API and gRPC
+I will get inspiration by this one: https://github.com/MarioCarrion/todo-api-microservice-example
